@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "If you use these tables, please cite them as below and link to the table's page."
+title: "Outage Brief open data"
+type: dataset
+authors:
+  - name: "Outage Brief"
+license: CC-BY-4.0
+url: "https://outagebrief.com/"
+date-released: 2026-12-04
