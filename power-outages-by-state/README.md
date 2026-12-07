@@ -17,7 +17,7 @@ Source and latest version: https://outagebrief.com/backup-power/power-outages-by
 
 As of 2026-12-04. License: CC BY 4.0. Credit Outage Brief and link to the page.
 
-Cite as: Outage Brief. Power outages by U.S. state, 2025 and 2024. https://outagebrief.com/backup-power/power-outages-by-state/. Retrieved 2026-12-04.
+Cite as: Outage Brief. Power outages by U.S. state, 2025 and 2024. https://outagebrief.com/backup-power/power-outages-by-state/. Retrieved 2026-12-06.
 
 Embed the live table:
 

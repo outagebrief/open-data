@@ -14,4 +14,4 @@ Each folder has the CSV, the JSON and a README with the source page, notes, a ci
 
 CC BY 4.0 (see `LICENSE`). Credit Outage Brief and link to the table's page.
 
-Last checked: 2026-12-04
+Last checked: 2026-12-06
