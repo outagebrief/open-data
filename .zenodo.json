@@ -1,7 +1,7 @@
 {
   "title": "Outage Brief open data",
   "upload_type": "dataset",
-  "description": "<p>Open CC BY 4.0 tables behind Outage Brief's guides. Every figure names the page it was read on. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://outagebrief.com/backup-power/power-outages-by-state/\">Power outages by U.S. state, 2025 and 2024</a></li></ul>",
+  "description": "<p>Open CC BY 4.0 tables behind Outage Brief's guides. Every figure names the page it was read on. The canonical, latest copy of each table lives on its page:</p><ul><li><a href=\"https://outagebrief.com/backup-power/power-outages-by-state/\">Power outages by U.S. state, 2025 and 2024</a></li><li><a href=\"https://outagebrief.com/battery-backup-ups/ups-run-times-by-load/\">UPS run times by load: 37 home and office models</a></li></ul>",
   "creators": [
     {
       "name": "Outage Brief"
@@ -16,6 +16,11 @@
   "related_identifiers": [
     {
       "identifier": "https://outagebrief.com/backup-power/power-outages-by-state/",
+      "relation": "isSupplementTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://outagebrief.com/battery-backup-ups/ups-run-times-by-load/",
       "relation": "isSupplementTo",
       "resource_type": "dataset"
     }
